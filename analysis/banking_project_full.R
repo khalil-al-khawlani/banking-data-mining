@@ -1,9 +1,5 @@
 # Project Title: Banking Dataset Analysis
 # Group Number: 1
-# Student Names:
-# 1. Ghadah Ali bin Al-Shehri (Student ID: 444821091)
-# 2. Jana Khalid Al-Qahtani (Student ID: 445803988)
-# 3. Waad Abdulaziz Al-Buraik (Student ID: 443813233)
 
 #### Full Data Mining Workflow (CRISP-DM) using R
 #### This script is POSIT Cloud compatible. Place it at repository root and run in RStudio / Posit.
